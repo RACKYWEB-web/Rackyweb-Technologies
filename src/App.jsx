@@ -1,3 +1,4 @@
+
 import { useEffect, useState } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import MainLayout from './layouts/MainLayout.jsx'
@@ -11,6 +12,9 @@ import Contact from './pages/Contact/Contact.jsx'
 import { Icon } from './utils/icons.jsx'
 import Consultation from './pages/Consultation/Consultation.jsx'
 import Admin from './admin/Admin.jsx'
+
+// NEW: Developer Toolkit
+import DeveloperToolkit from './pages/DeveloperToolkit/DeveloperToolkit.jsx'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -71,6 +75,13 @@ export default function App() {
             <Route path="/academy" element={<Academy />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/consultation" element={<Consultation />} />
+
+            {/* NEW: Rackyweb Developer Toolkit */}
+            <Route
+              path="/developer-toolkit"
+              element={<DeveloperToolkit />}
+            />
+
             <Route path="/admin" element={<Admin />} />
 
             <Route

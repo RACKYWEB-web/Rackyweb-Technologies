@@ -430,6 +430,88 @@ export default function Home() {
 
 
       {/* =========================
+    DEVELOPER TOOLKIT
+========================== */}
+
+<section className="section-pad py-24 md:py-32 bg-[radial-gradient(circle_at_15%_30%,rgba(59,130,246,0.12),transparent_32%),radial-gradient(circle_at_85%_70%,rgba(124,58,237,0.12),transparent_32%),linear-gradient(135deg,#070b15_0%,#0c1322_50%,#050811_100%)] border-y border-white/[0.06]">
+
+  <div className="container-page">
+
+    <Section className="relative overflow-hidden rounded-[2rem] border border-white/[0.08] bg-[linear-gradient(135deg,rgba(59,130,246,0.10),rgba(255,255,255,0.025)_48%,rgba(124,58,237,0.10))] p-8 md:p-14">
+
+      <div className="absolute -right-32 -top-32 w-96 h-96 rounded-full bg-electric-500/10 blur-[100px]" />
+
+      <div className="relative grid lg:grid-cols-[1fr_auto] gap-10 items-center">
+
+        <div>
+
+          <span className="font-mono text-[10px] uppercase tracking-[0.22em] text-electric-400">
+            Rackyweb Developer Toolkit
+          </span>
+
+          <h2 className="font-display font-bold text-3xl md:text-5xl text-ink-50 mt-6 tracking-tight">
+            Your Code.
+            <br />
+
+            <span className="gradient-text">
+              Your Tools. Your Creativity.
+            </span>
+          </h2>
+
+          <p className="text-ink-400 leading-8 mt-6 max-w-2xl">
+            Access free online tools built to make development easier.
+            Format JSON, generate QR codes, create secure passwords,
+            convert Base64, format HTML and CSS, and work smarter
+            with Rackyweb Developer Toolkit.
+          </p>
+
+          <div className="flex flex-wrap gap-3 mt-8">
+
+            <Button
+              to="/developer-toolkit"
+              variant="primary"
+            >
+              Explore Free Developer Tools →
+            </Button>
+
+          </div>
+
+          <div className="flex flex-wrap gap-x-6 gap-y-3 mt-8 text-xs text-ink-500">
+
+            <span>Free Online Tools</span>
+            <span>Developer Utilities</span>
+            <span>No Account Required</span>
+
+          </div>
+
+        </div>
+
+        <div className="hidden md:flex w-40 h-40 lg:w-48 lg:h-48 rounded-[2rem] border border-white/10 bg-navy-950/70 backdrop-blur-xl items-center justify-center">
+
+          <div className="text-center">
+
+            <span className="block font-mono text-5xl font-bold gradient-text">
+              {"</>"}
+            </span>
+
+            <span className="block font-mono text-[9px] uppercase tracking-[0.2em] text-ink-500 mt-3">
+              Developer Tools
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </Section>
+
+  </div>
+
+</section>
+
+
+      {/* =========================
           FOUNDER
       ========================== */}
 

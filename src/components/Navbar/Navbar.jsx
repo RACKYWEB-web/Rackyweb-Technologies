@@ -12,6 +12,7 @@ const links = [
   { to: '/projects', label: 'Projects' },
   { to: '/team', label: 'Team' },
   { to: '/academy', label: 'Academy' },
+  { to: '/developer-toolkit', label: 'Developer Toolkit' },
   { to: '/contact', label: 'Contact' },
 ]
 
