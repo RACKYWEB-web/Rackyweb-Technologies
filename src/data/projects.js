@@ -1,3 +1,5 @@
+export const projectCategories = ['All', 'Web', 'AI', 'Software', 'Education', 'Business', 'E-commerce']
+
 export const projects = [
   {
     id: 'proj-1',

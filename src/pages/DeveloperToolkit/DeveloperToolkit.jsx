@@ -7,7 +7,7 @@ import PasswordGenerator from "./tools/PasswordGenerator.jsx";
 import ColourPicker from "./tools/ColourPicker.jsx";
 import WordCounter from "./tools/WordCounter.jsx";
 import HTMLFormatter from "./tools/HTMLFormatter.jsx";
-import CSSFormatter from "./tools/cssFormatter.jsx";
+import CSSFormatter from "./tools/CSSFormatter.jsx";
 import Base64Converter from "./tools/Base64Converter.jsx";
 
 import "./DeveloperToolkit.css";
