@@ -1,11 +1,7 @@
-// Placeholder project data — structured so real projects can replace these
-// entries directly. Set "placeholder: false" once a real project is added.
-export const projectCategories = ['All', 'Web', 'AI', 'Software', 'Education', 'Business', 'E-commerce']
-
 export const projects = [
   {
     id: 'proj-1',
-    title: '[where business meets innovation]',
+    title: '[where business meets innovation coming soon]',
     category: 'Web',
     description: '[A business platform made for innovative companies.]',
     technologies: ['React', 'Vite', 'Tailwind CSS'],
@@ -14,11 +10,11 @@ export const projects = [
   },
   {
     id: 'proj-2',
-    title: '[RackyGPT coming soon]',
-    category: 'AI',
-    description: '[RackyGPT from  the RackyAI company being under development is trained to help in daily life activities and also in the area of software technologies to guide to the right path.]',
-    technologies: ['Python', 'AI APIs'],
-    link: '',
+    title: '[Edwards portfolio]',
+    category: 'web',
+    description: '[Edwards portfolio the portfolio of the owner of rackyweb technologies designed as a biography and more precision to give a clearer view of who Edward is thank you as you go through it.]',
+    technologies: ['react', 'Tailwind css'],
+    link: 'https://rackyweb-web.github.io/Edward-portfolio/',
     placeholder: true,
   },
   {
@@ -26,7 +22,7 @@ export const projects = [
     title: '[Rackyweb nexus]',
     category: 'web',
     description: '[built by developers for developers, a platform for changing innovation and tech academy .]',
-    technologies: ['Html', 'css' , 'javacript'],
+    technologies: ['Html', 'css', 'javacript'],
     link: '',
     placeholder: true,
   },
@@ -35,7 +31,7 @@ export const projects = [
     title: '[Rackyweb Tech academy]',
     category: 'Education',
     description: '[a platform where interested candidates can enroll for ther academic journey in software technology.]',
-    technologies: ['React', 'Supabase' , 'git and github'],
+    technologies: ['React', 'Supabase', 'git and github'],
     link: '',
     placeholder: true,
   },
@@ -59,7 +55,7 @@ export const projects = [
   },
 ]
 
-// Deeper case studies — Problem \u2192 Strategy \u2192 Solution \u2192 Technology \u2192 Result
+// Deeper case studies — Problem → Strategy → Solution → Technology → Result
 export const caseStudies = [
   {
     id: 'case-1',
@@ -67,7 +63,7 @@ export const caseStudies = [
     problem: '[facing the diffculty of the backend ]',
     strategy: '[the strategic approach taken was to understand the problem and understanding the tools needed, and applying the right tools makes it more effective.]',
     solution: '[applying the right software tools gave the right solution.]',
-    technology: ['React', 'Node.js', 'PostgreSQL' , 'Go'],
+    technology: ['React', 'Node.js', 'PostgreSQL', 'Go'],
     result: '[up and running on the internet the result is effective and outstanding .]',
     placeholder: true,
   },
